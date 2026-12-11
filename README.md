@@ -43,6 +43,9 @@ This function caught my eye because it had two keyword(s) in it: "save" and "Fil
 
 So obviously this function interacts with the file-system.
 
+<img width="452" height="442" alt="image" src="https://github.com/user-attachments/assets/6a8a8604-89e7-48ec-a485-31b1dc26fd0e" />
+
+
 Looking at their API page (https://zomboid-javadoc.com/41.78/zombie/network/ServerSettings.html) gives us a few hints on what this function did besides decompilation.
 
 ```java

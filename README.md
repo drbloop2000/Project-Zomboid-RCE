@@ -1,6 +1,6 @@
 # Project-Zomboid-RCE
 
-In early September of 2026, I discovered a sandbox escape vulnerability in Project Zomboid that enables Remote Code Execution from a Lua mod.
+In late September of 2026, I discovered a sandbox escape vulnerability in Project Zomboid that enables Remote Code Execution from a Lua mod.
 
 <img width="302" height="200" alt="image" src="https://github.com/user-attachments/assets/600e9415-6a74-40cd-ad14-776f67e9d61a" />
 

@@ -526,7 +526,10 @@ Also, I asked a clanker to generate a code diff before and after the patch so he
 ## Timeline
 
 September 27th - Found and attempted contact over Discord.
+
 September 29th - Attempt contact over their Fourms, vulnerability was made aware of during this time.
+
+
 October 26th - Probably patched in https://theindiestone.com/forums/topic/102705-4222-patch-notes/
 
 

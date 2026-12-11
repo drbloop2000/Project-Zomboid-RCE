@@ -19,6 +19,8 @@ It being written in Java is mostly a good thing and a bad thing for me.
 
 Java is pretty easy to reverse when decompiled, but I also do not know much Java. 
 
+When I found out it was made in Java I almost gave up, I do not like Java, and I have no interest or passion in learning more about it, but besides that I decided to solider on anyway.
+
 I was able to successfully decompile the game with Vineflower.
 
 Ironically, this was not my first time playing around with Project Zomboid's Lua sandbox, where I tried the basics and failed.

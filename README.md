@@ -134,6 +134,8 @@ Luckily for us, even though this contains invalid syntax the .bat file will cont
 
 After publishing the mod privately to the workshop, I was able to demonstrate RCE in a VM on video. :D
 
+<img width="770" height="338" alt="image" src="https://github.com/user-attachments/assets/18d2f0c5-a913-4a09-b17e-f358b018857e" />
+
 
 https://github.com/user-attachments/assets/275e178c-606f-4c06-b615-905e248695e5
 

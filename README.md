@@ -537,6 +537,6 @@ September 27th - Found and attempted contact over Discord.
 September 29th - Attempt contact over their Fourms, vulnerability was made aware of during this time.
 
 
-October 26th - Probably patched in https://theindiestone.com/forums/topic/102705-4222-patch-notes/
+December 16th - Fixed in https://projectzomboid.com/blog/news/2026/12/build-42-23-released/
 
 
